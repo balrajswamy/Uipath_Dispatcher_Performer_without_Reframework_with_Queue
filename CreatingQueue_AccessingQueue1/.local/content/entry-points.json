@@ -1,0 +1,10 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "5a3364ea-7fe6-4b79-b7f9-768c89b2dc7f",
+      "type": "process"
+    }
+  ]
+}
